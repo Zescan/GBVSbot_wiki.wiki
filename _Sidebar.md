@@ -1,1 +1,0 @@
-[홈으로](https://github.com/kh2human/gbvsbot-jobs/wiki)
