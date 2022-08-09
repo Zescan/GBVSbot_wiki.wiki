@@ -5,7 +5,7 @@
 
 [heroku 구성](https://github.com/kh2human/gbvsbot-jobs/wiki/heroku)
 
-[환경 구성](#)
+[환경 구성](https://github.com/kh2human/gbvsbot-jobs/wiki/setup)
 
 [소스 구성](#)
 
