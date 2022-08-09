@@ -1,7 +1,7 @@
 # 목차
 [데이터베이스](https://github.com/kh2human/gbvsbot-jobs/wiki/database)
 
-[git 구성](#)
+[git 구성](https://github.com/kh2human/gbvsbot-jobs/wiki/git)
 
 [heroku 구성](#)
 
