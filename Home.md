@@ -3,7 +3,7 @@
 
 [git 구성](https://github.com/kh2human/gbvsbot-jobs/wiki/git)
 
-[heroku 구성](#)
+[heroku 구성](https://github.com/kh2human/gbvsbot-jobs/wiki/heroku)
 
 [이 페이지](#)
 
