@@ -1,6 +1,8 @@
 # 목차
 [데이터베이스](https://github.com/kh2human/gbvsbot-jobs/wiki/database)
 
+[디스코드 로컬 서버 구성](https://github.com/kh2human/gbvsbot-jobs/wiki/discord)
+
 [git 구성](https://github.com/kh2human/gbvsbot-jobs/wiki/git)
 
 [heroku 구성](https://github.com/kh2human/gbvsbot-jobs/wiki/heroku)
