@@ -1,1 +1,16 @@
-Welcome to the gbvsbot-jobs wiki!
+# 목차
+[데이터베이스](https://github.com/kh2human/gbvsbot-jobs/wiki/database)
+
+[git 구성](#)
+
+[heroku 구성](#)
+
+[이 페이지](#)
+
+[환경 구성](#)
+
+[소스 구성](#)
+
+
+# 참고사항
+* 현재 기존 제작자 분의 github에 작업을 진행하고 있으나 가능하면 별개의 저장소를 만들어서 사용하는 것을 권장합니다.
