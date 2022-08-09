@@ -5,8 +5,6 @@
 
 [heroku 구성](https://github.com/kh2human/gbvsbot-jobs/wiki/heroku)
 
-[이 페이지](#)
-
 [환경 구성](#)
 
 [소스 구성](#)
