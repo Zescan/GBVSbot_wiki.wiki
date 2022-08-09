@@ -1,5 +1,3 @@
-[홈으로](https://github.com/kh2human/gbvsbot-jobs/wiki)
-
 # 필요한 것
 * [sqlitebrower](https://github.com/sqlitebrowser/sqlitebrowser) [최신버전](https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/v3.12.2)
 
@@ -40,5 +38,3 @@
 * 시동프레임에 기술된 영어 표기를 한글로 변환하기 위해 사용하는 테이블입니다.
 > tip
 * 팁에 관련된 내용을 다루는 테이블입니다.
-
-[홈으로](https://github.com/kh2human/gbvsbot-jobs/wiki)
