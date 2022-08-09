@@ -1,5 +1,5 @@
 # 목차
-[데이터베이스](#)
+[데이터베이스](https://github.com/kh2human/gbvsbot-jobs/wiki/database)
 
 [git 구성](#)
 
