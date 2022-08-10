@@ -7,6 +7,8 @@
 
 [heroku 구성](https://github.com/kh2human/gbvsbot-jobs/wiki/heroku)
 
+[npm 구성](https://github.com/kh2human/gbvsbot-jobs/wiki/npm)
+
 [환경 구성](https://github.com/kh2human/gbvsbot-jobs/wiki/setup)
 
 [소스 구성](https://github.com/kh2human/gbvsbot-jobs/wiki/source)
