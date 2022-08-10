@@ -5,6 +5,11 @@
 > 필수는 아님
 * https://tortoisegit.org/ 참고 
 
+# 포크 생성 
+* [기존 저장소](https://github.com/crew852/GBVSbot) 접속 
+* 우측상단의 "Fork" 선택 
+* "Create a new fork" 선택 
+
 # 주요 git 관련 명령어
 > 작업 위치에서 실행
 
