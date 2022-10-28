@@ -5,7 +5,7 @@
 
 [git 구성](https://github.com/zescan/gbvsbot_wiki/wiki/git)
 
-[heroku 구성](https://github.com/zescan/gbvsbot_wiki/wiki/heroku)
+[오라클 클라우드 구성](https://github.com/zescan/gbvsbot_wiki/wiki/oci)
 
 [npm 구성](https://github.com/zescan/gbvsbot_wiki/wiki/npm)
 
