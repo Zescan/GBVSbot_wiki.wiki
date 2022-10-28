@@ -29,6 +29,21 @@
 `sudo apt install python3-pip`
 * 파이썬 pip 설치
 
+`pip install discord.py==1.7.2`
+
+`pip install discord-py-interactions==3.0.2`
+
+`pip install python-dotenv`
+
+`pip install pynacl`
+
+`pip install asyncio`
+
+`pip install numpy`
+
+*봇 구동시 필요한 파이썬 패키지 설치
+
+
 # GIT 소스 가져오기
 `git init`
 * 초기화
