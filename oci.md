@@ -19,35 +19,42 @@
 * `ubuntu` 로 로그인
 
 # 인스턴스 배포 환경 구성
-* `sudo apt update` 패키지 갱신
 
-* `sudo apt upgrade` 패키지 버전업
+`sudo apt update`
+* 패키지 갱신
 
-* `sudo apt install python3-pip` 파이썬 pip 설치
+`sudo apt upgrade`
+* 패키지 버전업
+
+`sudo apt install python3-pip`
+* 파이썬 pip 설치
 
 # GIT 소스 가져오기
-* `git init`
+`git init`
+* 초기화
 
-* `git config --global user.name "USER NAME"
+`git config --global user.name "USER NAME"`
+`git config --global user.email "USER EMAIL"`
+* 유저 정보 입력
 
-* `git config --global user.email "USER EMAIL"
-
-* `git clone 깃허브 repository 주소`
+`git clone 깃허브 repository 주소`
+* 깃허브 소스 가져오기
 
 
 # bot 토큰, 채널 ID 환경변수 설정
-* `vi .env`
-
-* `channel_id=채널ID
-Bot_token=봇 토큰` 입력
-
-
- 
 
 > 작업 위치에서 실행
+`vi .env`
+* .env 생성 및 편집
 
-`heroku login`
-* heroku 서버에 적용을 준비하기 위한 로그인
+`channel_id=채널ID`
+`Bot_token=봇 토큰`
+* channel id, 봇 토큰 입력 후 저장
 
-`git push heroku`
-* github 저장소에 적용된 내역을 heroku 서버에 적용한 뒤 빌드 및 서버 재실행
+# 봇 호스팅
+> 작업 위치에서 실행
+`tmux`
+* 작업 터미널 실행. tmux를 사용하여 실행시 인스턴스 접속 종료해도 실행한 코드는 종료되지 않음
+
+`python3 bot.py`
+* 디스코드 봇 24시간 호스팅
