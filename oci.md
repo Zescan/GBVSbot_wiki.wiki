@@ -1,4 +1,4 @@
-# heroku command line 설치
+# 오라클 클라우드 계정 설정 (해외결제 가능한 신용카드 필요 - 인증용, 사용은 무료)
 * https://devcenter.heroku.com/categories/command-line 참고
 
 # 주요 git 관련 명령어
