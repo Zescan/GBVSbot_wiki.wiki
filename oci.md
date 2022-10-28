@@ -10,8 +10,7 @@
 * add SSH keys 항목에서 private key, public key 둘 다 다운로드
 
 # SSH 접속 환경 구성
-* PuTTY 설치
-* https://www.putty.org/
+* PuTTY 설치 https://www.putty.org/
 
 * PuTTYgen 사용하여 private key를 변환
 
