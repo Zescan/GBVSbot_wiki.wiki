@@ -18,7 +18,7 @@
 
 * `ubuntu` 로 로그인
 
-# 인스턴스 배포 환경 구성
+# 인스턴스 기본 환경 구성
 
 `sudo apt update`
 * 패키지 갱신
@@ -28,6 +28,21 @@
 
 `sudo apt install python3-pip`
 * 파이썬 pip 설치
+
+# GIT 소스 가져오기
+`git init`
+* 초기화
+
+`git config --global user.name "USER NAME"`
+`git config --global user.email "USER EMAIL"`
+* 유저 정보 입력
+
+`git clone 깃허브 repository 주소`
+* 깃허브 소스 가져오기
+
+# 파이썬 구동 환경 구성
+
+> 작업 위치에서 실행
 
 `pip install discord.py==1.7.2`
 
@@ -42,19 +57,6 @@
 `pip install numpy`
 
 * 봇 구동시 필요한 파이썬 패키지 설치
-
-
-# GIT 소스 가져오기
-`git init`
-* 초기화
-
-`git config --global user.name "USER NAME"`
-`git config --global user.email "USER EMAIL"`
-* 유저 정보 입력
-
-`git clone 깃허브 repository 주소`
-* 깃허브 소스 가져오기
-
 
 # bot 토큰, 채널 ID 환경변수 설정
 
