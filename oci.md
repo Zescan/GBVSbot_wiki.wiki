@@ -1,5 +1,6 @@
-# 오라클 클라우드 계정 설정 (해외결제 가능한 신용카드 필요 - 인증용, 사용은 무료)
-* https://devcenter.heroku.com/categories/command-line 참고
+# 오라클 클라우드 계정 설정
+* 해외결제 가능한 신용카드 필요 - 인증용, 사용은 무료
+* https://www.oracle.com/kr/cloud/free/
 
 # 주요 git 관련 명령어
 > 작업 위치에서 실행
